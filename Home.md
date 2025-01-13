@@ -3,4 +3,4 @@ https://github.com/woowacourse-teams/2024-code-zap/wiki/1%EC%B0%A8-%EC%8A%A4%ED%
 
 https://hbase.tistory.com/223
 
-https://github.com/woowacourse-teams/2024-mouda
+https://github.com/orgs/woowacourse-teams/repositories
