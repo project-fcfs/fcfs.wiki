@@ -19,3 +19,4 @@
 * [k6 부하테스트](https://github.com/project-fcfs/fcfs/wiki/Rate-Limiter)
 * [Rate Limiter](https://github.com/project-fcfs/fcfs/wiki/Rate-Limiter)
 * [스레드 개수 성능 비교](https://github.com/project-fcfs/fcfs/wiki/%EC%93%B0%EB%A0%88%EB%93%9C-%EA%B0%9C%EC%88%98%EC%97%90-%EB%94%B0%EB%A5%B8-%EC%84%B1%EB%8A%A5-%EB%B3%80%ED%99%94)
+* [트러블 슈팅](https://github.com/project-fcfs/fcfs/wiki/%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85)
