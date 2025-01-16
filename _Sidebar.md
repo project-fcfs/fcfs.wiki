@@ -1,8 +1,7 @@
 ## 🛒 PickMe
 ### 프로젝트
 * [프로젝트 소개](https://github.com/project-fcfs/fcfs/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%86%8C%EA%B0%9C)
-* [ERD](https://github.com/project-fcfs/fcfs/wiki/ERD)
-* [API 명세서](https://github.com/project-fcfs/fcfs/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C)
+* [ERD & API 명세서](https://github.com/project-fcfs/fcfs/wiki/ERD)
 * [개발과정](https://github.com/project-fcfs/fcfs/wiki/%EA%B0%9C%EB%B0%9C%EA%B3%BC%EC%A0%95)
 * [사용자 시나리오](https://github.com/project-fcfs/fcfs/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4)
 * [아키텍처](https://github.com/project-fcfs/fcfs/wiki/%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98)
