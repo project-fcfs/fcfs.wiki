@@ -1,5 +1,6 @@
-## 프로젝트
-- ERD
+## 🛒 PickMe
+### 프로젝트
+* [ERD](https://github.com/project-fcfs/fcfs/wiki/ERD)
 - API 명세서
 - 개발과정
 - 사용자 시나리오
