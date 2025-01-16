@@ -9,6 +9,7 @@
 
 ## 규칙 및 정책
 - [컨벤션](https://github.com/project-fcfs/fcfs/wiki/%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98)
+- [에러 코드](https://github.com/project-fcfs/fcfs/wiki/%EC%97%90%EB%9F%AC%EC%BD%94%EB%93%9C)
 - [로그 모니터링](https://github.com/project-fcfs/fcfs/wiki/%EB%B0%B1%EC%97%94%EB%93%9C-%EB%A1%9C%EA%B7%B8-%EB%AA%A8%EB%8B%88%ED%84%B0%EB%A7%81-%EA%B5%AC%EC%84%B1%EB%8F%84)
 - [메트릭 모니터링](https://github.com/project-fcfs/fcfs/wiki/%EC%8A%A4%ED%94%84%EB%A7%81-%EB%A9%94%ED%8A%B8%EB%A6%AD-%EB%AA%A8%EB%8B%88%ED%84%B0%EB%A7%81-%EA%B5%AC%EC%84%B1%EB%8F%84)
 
