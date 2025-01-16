@@ -15,7 +15,7 @@
 ## 백엔드 
 * [기술스택 및 선정이유](https://github.com/project-fcfs/fcfs/wiki/%EB%B0%B1%EC%97%94%EB%93%9C-%EA%B8%B0%EC%88%A0%EC%8A%A4%ED%83%9D-%EB%B0%8F-%EC%84%A0%EC%A0%95-%EC%9D%B4%EC%9C%A0)
 * [조회 성능 개선](https://github.com/project-fcfs/fcfs/wiki/%EC%A1%B0%ED%9A%8C-%EC%84%B1%EB%8A%A5-%EA%B0%9C%EC%84%A0)
-* [주문 성능 비교](https://github.com/project-fcfs/fcfs/wiki/%EC%A1%B0%ED%9A%8C-%EC%84%B1%EB%8A%A5-%EA%B0%9C%EC%84%A0)
+* [주문 성능 비교](https://github.com/project-fcfs/fcfs/wiki/%EC%A3%BC%EB%AC%B8-%EB%8F%99%EC%8B%9C%EC%84%B1-%EC%84%B1%EB%8A%A5-%EB%B9%84%EA%B5%90)
 * [k6 부하테스트](https://github.com/project-fcfs/fcfs/wiki/Rate-Limiter)
 * [Rate Limiter](https://github.com/project-fcfs/fcfs/wiki/Rate-Limiter)
 * [스레드 개수 성능 비교](https://github.com/project-fcfs/fcfs/wiki/%EC%93%B0%EB%A0%88%EB%93%9C-%EA%B0%9C%EC%88%98%EC%97%90-%EB%94%B0%EB%A5%B8-%EC%84%B1%EB%8A%A5-%EB%B3%80%ED%99%94)
