@@ -5,6 +5,7 @@ RDS 사양: CPU 2개, 1 GB (Aws t4g micro 기준) [RDS 사양표](https://aws.am
 인스턴스 사양: CPU 1개, 1 GB (Aws t2 micro 기준) [EC2 사양표](https://docs.aws.amazon.com/ko_kr/ec2/latest/instancetypes/gp.html)
 
 ### Rate Limiter 사용을 결심한 계기
+https://chalk-catmint-578.notion.site/17d23fd2425580a0a68adb584ae3c23c?pvs=4
 <img src="https://github.com/user-attachments/assets/d78fdb8e-1906-4199-924b-b38ca335e468" width=800>
 
 - 위 차트에서 알 수 있듯이, 동시 사용자 수가 많아질수록 실패율이 급증하고 있다.
@@ -21,4 +22,4 @@ RDS 사양: CPU 2개, 1 GB (Aws t4g micro 기준) [RDS 사양표](https://aws.am
 - 무엇보다 GateWay에서 기본적으로 사용하는 알고리즘으로 따로 다른 알고리즘을 적용할 필요가 없다
 
 ### 튜닝하기
-
+https://chalk-catmint-578.notion.site/Rate-Limiter-17e23fd242558034a2dbfaeb57ee1bee?pvs=4
